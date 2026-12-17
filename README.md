@@ -4,32 +4,6 @@
 <thead><tr><th style="vertical-align:top;border:1px solid #999;padding:8px" width="20%">Section</th><th style="vertical-align:top;border:1px solid #999;padding:8px">Content</th></tr></thead>
 <tbody>
 <tr>
-<td style="vertical-align:top;border:1px solid #999;padding:8px"><strong>Reference Number / Title and Date</strong></td>
-<td style="vertical-align:top;border:1px solid #999;padding:8px">
-<p><strong>Reference number:</strong> <code>[TBC: e.g. ADR-SF-INT-001]</code></p>
-<p><strong>Title:</strong> Salesforce integration changes: (D1) Connected Apps to External Client Apps for inbound access; (D2) Apigee to Kong for outbound callouts through the existing Named Credentials</p>
-<p><strong>Date:</strong> 17 Dec 2026</p>
-</td>
-</tr>
-<tr>
-<td style="vertical-align:top;border:1px solid #999;padding:8px"><strong>Author</strong></td>
-<td style="vertical-align:top;border:1px solid #999;padding:8px">
-<p><code>[TBC: name, role]</code></p>
-</td>
-</tr>
-<tr>
-<td style="vertical-align:top;border:1px solid #999;padding:8px"><strong>Status</strong></td>
-<td style="vertical-align:top;border:1px solid #999;padding:8px">
-<p>Proposed: for Architecture Forum approval.</p>
-</td>
-</tr>
-<tr>
-<td style="vertical-align:top;border:1px solid #999;padding:8px"><strong>Governance Body</strong></td>
-<td style="vertical-align:top;border:1px solid #999;padding:8px">
-<p>Architecture Review Forum <code>[TBC: forum name]</code></p>
-</td>
-</tr>
-<tr>
 <td style="vertical-align:top;border:1px solid #999;padding:8px"><strong>Recommended Decisions</strong></td>
 <td style="vertical-align:top;border:1px solid #999;padding:8px">
 <table style="border-collapse:collapse" border="1" cellpadding="4">
