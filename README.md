@@ -1,5 +1,3 @@
-# Architecture Decision Record
-
 <table style="border-collapse:collapse;width:100%">
 <thead><tr><th style="vertical-align:top;border:1px solid #999;padding:8px" width="20%">Section</th><th style="vertical-align:top;border:1px solid #999;padding:8px">Content</th></tr></thead>
 <tbody>
